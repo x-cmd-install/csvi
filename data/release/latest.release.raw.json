@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1510283,
       "digest": "sha256:98c04baa8253c28a99c5d1f13538d941145ad91fc045a411435ad606c47c8673",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-27T04:29:23Z",
       "updated_at": "2026-11-27T04:29:25Z",
       "browser_download_url": "https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-darwin-arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1484309,
       "digest": "sha256:6ca3e67fae2b9563aa86b56424ec1f2070845370827c61126be3eb037532a9cd",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-27T04:29:23Z",
       "updated_at": "2026-11-27T04:29:24Z",
       "browser_download_url": "https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-freebsd-amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1496792,
       "digest": "sha256:4ec82062de9f8b6ad9384730ce66a4b5ccfff1fa87378e8cfe800fbb9ba53291",
-      "download_count": 23,
+      "download_count": 29,
       "created_at": "2026-11-27T04:29:23Z",
       "updated_at": "2026-11-27T04:29:24Z",
       "browser_download_url": "https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-linux-amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1602763,
       "digest": "sha256:c6959ccd91815e22e641b0a0cca7962eed54d1569c7b3efcaa3eb3397c6f964a",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-11-27T04:29:25Z",
       "updated_at": "2026-11-27T04:29:26Z",
       "browser_download_url": "https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-windows-amd64.zip"
