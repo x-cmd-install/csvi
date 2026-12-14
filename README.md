@@ -14,11 +14,11 @@ x install csvi
 
 ## Code insight
 
-Total: **7,277** lines of code across **48** files in the top 5 languages.
+Total: **7,321** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,037 | 145 | 498 | 41 |
+| Go | 5,081 | 146 | 500 | 42 |
 | Html | 2,146 | 6 | 17 | 4 |
 | Makefile | 55 | 0 | 14 | 1 |
 | Json | 28 | 0 | 0 | 1 |
@@ -33,7 +33,7 @@ Total: **7,277** lines of code across **48** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.26.0` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-14
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **7,277** lines of code across **48** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 113 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 1 · **Commits**: 1026
+- **Releases**: 52 · **Merged PRs**: 116 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 1 · **Commits**: 1039
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 5 | 0 | 3 | 1 | 24 |
-| last60d | 2026-10-14 | 2 | 8 | 0 | 3 | 1 | 24 |
-| 90d | 2026-09-14 | 3 | 10 | 0 | 5 | 1 | 39 |
-| last180d | 2026-06-16 | 4 | 12 | 0 | 6 | 1 | 48 |
-| 360d | 2025-12-18 | 18 | 90 | 0 | 8 | 1 | 245 |
-| last720d | 2024-12-23 | 26 | 112 | 0 | 14 | 1 | 591 |
+| 30d | 2026-11-14 | 1 | 8 | 0 | 3 | 1 | 34 |
+| last60d | 2026-10-15 | 2 | 10 | 0 | 3 | 1 | 34 |
+| 90d | 2026-09-15 | 3 | 13 | 0 | 5 | 1 | 49 |
+| last180d | 2026-06-17 | 4 | 15 | 0 | 6 | 1 | 58 |
+| 360d | 2025-12-19 | 18 | 91 | 0 | 8 | 1 | 255 |
+| last720d | 2024-12-24 | 26 | 115 | 0 | 14 | 1 | 604 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for csvi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:22:14Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:40:08Z._
