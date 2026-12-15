@@ -14,12 +14,12 @@ x install csvi
 
 ## Code insight
 
-Total: **7,321** lines of code across **49** files in the top 5 languages.
+Total: **7,343** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 5,081 | 146 | 500 | 42 |
-| Html | 2,146 | 6 | 17 | 4 |
+| Html | 2,168 | 6 | 17 | 4 |
 | Makefile | 55 | 0 | 14 | 1 |
 | Json | 28 | 0 | 0 | 1 |
 | PowerShell | 11 | 0 | 1 | 1 |
@@ -32,8 +32,8 @@ Total: **7,321** lines of code across **49** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.26.0` (2026-11-27)
-- **Last commit**: 2026-12-14
+- **Latest**: `v1.27.0` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,30 +42,30 @@ Total: **7,321** lines of code across **49** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 116 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 1 · **Commits**: 1039
+- **Releases**: 53 · **Merged PRs**: 116 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 1 · **Commits**: 1042
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 8 | 0 | 3 | 1 | 34 |
-| last60d | 2026-10-15 | 2 | 10 | 0 | 3 | 1 | 34 |
-| 90d | 2026-09-15 | 3 | 13 | 0 | 5 | 1 | 49 |
-| last180d | 2026-06-17 | 4 | 15 | 0 | 6 | 1 | 58 |
-| 360d | 2025-12-19 | 18 | 91 | 0 | 8 | 1 | 255 |
-| last720d | 2024-12-24 | 26 | 115 | 0 | 14 | 1 | 604 |
+| 30d | 2026-11-15 | 2 | 8 | 0 | 3 | 1 | 37 |
+| last60d | 2026-10-16 | 3 | 8 | 0 | 3 | 1 | 37 |
+| 90d | 2026-09-16 | 4 | 13 | 0 | 5 | 1 | 52 |
+| last180d | 2026-06-18 | 5 | 15 | 0 | 6 | 1 | 61 |
+| 360d | 2025-12-20 | 19 | 91 | 0 | 8 | 1 | 258 |
+| last720d | 2024-12-25 | 27 | 115 | 0 | 14 | 1 | 607 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [csvi-v1.26.0-darwin-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-darwin-amd64.zip) | 1.5 MiB | `native/darwin/x64` |
-| [csvi-v1.26.0-darwin-arm64.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-darwin-arm64.zip) | 1.4 MiB | `native/darwin/arm64` |
-| [csvi-v1.26.0-freebsd-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-freebsd-amd64.zip) | 1.4 MiB | `other` |
-| [csvi-v1.26.0-linux-386.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-linux-386.zip) | 1.4 MiB | `other` |
-| [csvi-v1.26.0-linux-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-linux-amd64.zip) | 1.4 MiB | `native/linux/x64` |
-| [csvi-v1.26.0-windows-386.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-windows-386.zip) | 1.5 MiB | `native/win/x64` |
-| [csvi-v1.26.0-windows-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.26.0/csvi-v1.26.0-windows-amd64.zip) | 1.5 MiB | `native/win/x64` |
+| [csvi-v1.27.0-darwin-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-darwin-amd64.zip) | 1.5 MiB | `native/darwin/x64` |
+| [csvi-v1.27.0-darwin-arm64.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-darwin-arm64.zip) | 1.4 MiB | `native/darwin/arm64` |
+| [csvi-v1.27.0-freebsd-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-freebsd-amd64.zip) | 1.4 MiB | `other` |
+| [csvi-v1.27.0-linux-386.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-linux-386.zip) | 1.4 MiB | `other` |
+| [csvi-v1.27.0-linux-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-linux-amd64.zip) | 1.4 MiB | `native/linux/x64` |
+| [csvi-v1.27.0-windows-386.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-windows-386.zip) | 1.5 MiB | `native/win/x64` |
+| [csvi-v1.27.0-windows-amd64.zip](https://github.com/hymkor/csvi/releases/download/v1.27.0/csvi-v1.27.0-windows-amd64.zip) | 1.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for csvi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:40:08Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:52:47Z._
