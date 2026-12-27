@@ -10,3 +10,15 @@
     - dominiquini@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: csvi-bin
+  binname: csvi-bin
+  visiblename: csvi-bin
+  version: 1.27.0
+  origversion: 1.27.0-1
+  status: unique
+  summary: Terminal CSV Editor
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
