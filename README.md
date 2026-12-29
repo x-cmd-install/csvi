@@ -38,7 +38,7 @@ Total: **7,343** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 193 · **Forks**: 8 · **Open issues**: 18 · **Contributors**: 2
+- **Stars**: 194 · **Forks**: 8 · **Open issues**: 18 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,343** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 3 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-29 | 2 | 8 | 0 | 3 | 1 | 37 |
-| 90d | 2026-09-29 | 3 | 11 | 0 | 4 | 1 | 46 |
-| last180d | 2026-07-01 | 5 | 15 | 0 | 6 | 1 | 61 |
-| 360d | 2026-01-02 | 18 | 86 | 0 | 8 | 1 | 248 |
-| last720d | 2025-01-07 | 27 | 115 | 0 | 14 | 1 | 607 |
+| 30d | 2026-11-29 | 1 | 3 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 8 | 0 | 3 | 1 | 0 |
+| 90d | 2026-09-30 | 3 | 11 | 0 | 4 | 1 | 0 |
+| last180d | 2026-07-02 | 5 | 15 | 0 | 6 | 1 | 0 |
+| 360d | 2026-01-03 | 18 | 86 | 0 | 8 | 1 | 0 |
+| last720d | 2025-01-08 | 27 | 115 | 0 | 14 | 1 | 607 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for csvi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:43Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:21:13Z._
