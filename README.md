@@ -48,12 +48,12 @@ Total: **7,343** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 3 | 1 | 0 | 0 | 13 |
-| last60d | 2026-11-02 | 2 | 8 | 1 | 3 | 1 | 37 |
-| 90d | 2026-10-03 | 3 | 11 | 1 | 4 | 1 | 46 |
-| last180d | 2026-07-05 | 5 | 15 | 1 | 6 | 1 | 61 |
-| 360d | 2026-01-06 | 17 | 85 | 1 | 8 | 1 | 248 |
-| last720d | 2025-01-11 | 27 | 115 | 1 | 14 | 1 | 607 |
+| 30d | 2026-12-03 | 1 | 3 | 1 | 0 | 0 | 13 |
+| last60d | 2026-11-03 | 2 | 8 | 1 | 3 | 1 | 37 |
+| 90d | 2026-10-04 | 3 | 11 | 1 | 4 | 1 | 46 |
+| last180d | 2026-07-06 | 5 | 15 | 1 | 6 | 1 | 61 |
+| 360d | 2026-01-07 | 17 | 85 | 1 | 8 | 1 | 248 |
+| last720d | 2025-01-12 | 27 | 115 | 1 | 14 | 1 | 607 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for csvi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:21:10Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:51:45Z._
